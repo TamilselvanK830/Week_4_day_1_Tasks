@@ -69,22 +69,18 @@ A farmer has 17 sheep. All but 9 run away. How many sheep are left?
 1. **Verify Information:** Check important answers using trusted sources.
 2. **Prevent Hallucinations:** Ask the model to say "I don't know" when uncertain.
 3. **Validate Calculations:** Use Python or a calculator for important financial calculations.
-4. **Manage Context Length:** Split long documents into smaller sections and retrieve relevant information.
+4. **Manage Context Length:** Split long documents into smaller sections and retrieve relevant informations.
 5. **Human Review:** Require human approval for important business decisions.
 
 ## Concepts Covered
-
 - Knowledge Cutoff
 - Hallucination
 - Context Limits
 - Reasoning Errors
 - Business Safeguards
-
 ## Files
-
 - `task4.py` – Python program displaying the four experiment results and five safeguards.
 - `README.md` – Experiment observations, results, and safeguards.
 
 ## Conclusion
-
 This lab demonstrated that LLMs have limitations in recent knowledge, factual reliability, context retrieval, and reasoning. Verification, validation, and human supervision are important safeguards when using LLMs in business applications.
